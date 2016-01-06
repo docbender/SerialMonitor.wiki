@@ -1,6 +1,8 @@
 # SerialMonitor
 Program is simple piece of software designed for monitoring data on serial port. Time between received data messages is displayed (in miliseconds). In addition to the printing on the screen it allows write everything (or just communication) to a specified file.
 
+Program is written in C# so .NET (in version 3.5) is necessary.
+
 [[https://github.com/docbender/SerialMonitor/blob/master/img/SM1.png|alt=octocat]]
 [[https://github.com/docbender/SerialMonitor/blob/master/img/SM2.png|alt=octocat]]
 
@@ -41,4 +43,3 @@ Example:
 In program commands can be typed:
 * exit or ^C: program exit
 * send {data to send}: send specified data (in HEX format if data start with 0x otherwise ASCII is send)
-
