@@ -17,10 +17,10 @@ Program has also feature that allows answer to sender for specific message. This
     0x11 0x54 0x55
     0x25 0x26 0x56
 
-Data in file can be written:
-* in hex format with 0x leading bytes or 
-* in hex format with hex characters without spaces only (even count of characters required)
-* in ASCII format. 
+File data format can be:
+* hex with 0x leading bytes,
+* hex with hex characters without spaces only (even count of characters required),
+* ASCII. 
 
 Selected format must be used through whole file.
 
