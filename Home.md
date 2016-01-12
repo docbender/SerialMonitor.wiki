@@ -17,7 +17,12 @@ Program has also feature that allows answer to sender for specific message. This
     0x11 0x54 0x55
     0x25 0x26 0x56
 
-Data in file can be written in hex format with 0x leading bytes or with hex characters only without spaces (even count of characters required) or in ASCII format. Selected format must be used through whole file.
+Data in file can be written:
+* in hex format with 0x leading bytes or 
+* in hex format with hex characters without spaces only (even count of characters required)
+* in ASCII format. 
+
+Selected format must be used through whole file.
 
 ##Usage
 Program as commandline program support some parameters. First one (most important) PortName that represent port to open (ex. COM3). When program is started without parameters port COM1 with default parameters is used (on Mono platform default port is /dev/ttyS1).
