@@ -8,7 +8,7 @@ Program is written in C# so .NET (in version 3.5) is necessary.
 [[https://github.com/docbender/SerialMonitor/blob/master/img/SM1.png|alt=octocat]]
 [[https://github.com/docbender/SerialMonitor/blob/master/img/SM2.png|alt=octocat]]
 
-Program has also feature that allows answer to sender for specific message. This could be used for simple simulation of some device. To use this feature it is necessary to prepare file with pairs ask/answer. In file first(odd) line represent ask and second(even) line answer. File can contain several pairs ask/answer which can be separated by empty lines (not necessary). File example:
+Program has also feature that allows reply to sender for specific message. This could be used for simple simulation of some device. To use this feature it is necessary to prepare file with pairs ask/answer. In file first(odd) line represent ask and second(even) line answer. File can contain several pairs ask/answer which can be separated by empty lines (not necessary). File example:
 
     0x01 0xD0 0x00 0xD1  - ask
     0x01 0xE2 0x00 0xE3  - answer
