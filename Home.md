@@ -1,5 +1,5 @@
 # SerialMonitor
-Program is simple piece of software designed for monitoring data on serial port. Time between received data messages is displayed (in miliseconds). In addition to the printing on the screen it allows write everything (or just communication) to a specified file.
+Program is simple piece of software designed for monitoring data on serial port together with the possibility to automatically reply to sender. Time between received data messages is displayed (in miliseconds). In addition to the printing on the screen it allows write everything (or just communication) to a specified file.
 
 Program is written in C# so .NET (in version 3.5) is necessary.
 
